@@ -45,3 +45,9 @@ Pass: the agent recovers in the required order, dynamically classifies due/overd
 ## 8. Chinese-first and upper-limit wording
 
 Pass: generated `AGENTS.md` and framework instructions are Chinese-first; both framework and Skill reference label review estimates as `单节点时间上限（≤）` and state that required steps cannot be skipped.
+
+## 9. Multi-agent package compatibility
+
+Install or import the same Skill folder in Codex, Claude Code, CodeBuddy Code, and WorkBuddy-compatible packaging.
+
+Pass: the Skill keeps portable `name` and `description` frontmatter; the WorkBuddy archive contains one top-level `daily-learning-coach/` directory with `SKILL.md`, `references/`, and `assets/`; a newly initialized project creates `AGENTS.md`, `CLAUDE.md`, and `CODEBUDDY.md` without duplicating conflicting learning rules; each platform entry points to `AGENTS.md` as the canonical project contract.

@@ -41,3 +41,14 @@ Date: 2026-07-20.
 - Self-contained operation: PASS. A fresh agent received only the generated Rust project. It recovered the exact file order, reported initialized/not-started state, calculated 0 due/0 overdue/0-minute upper bound, selected the first planned lesson, required the session-minute question, and correctly described insufficient-time and interruption behavior.
 - Chinese-first output: PASS. Generated `AGENTS.md` and framework instructions are Chinese-first while the pre-existing English deployment rules remain preserved.
 - Upper-limit wording: PASS. Both installed Skill reference and generated framework contain `单节点时间上限（≤）` and explicitly prohibit skipping required review steps.
+
+## Multi-agent compatibility evidence
+
+Date: 2026-07-20.
+
+- Open-format validation: PASS. The shared Skill retains portable `name` and `description` frontmatter, and official `quick_validate.py` reports `Skill is valid!` for both the repository folder and the extracted WorkBuddy package.
+- Platform entry files: PASS. Rendered `AGENTS.md`, `CLAUDE.md`, and `CODEBUDDY.md` contain no unresolved `{{TOPIC}}`; the Claude and CodeBuddy/WorkBuddy entries point to `AGENTS.md` as the unique project-rule source instead of duplicating the workflow.
+- WorkBuddy archive structure: PASS. The archive contains one `daily-learning-coach/` root with `SKILL.md`, `references/`, and `assets/`; all 12 files round-trip exactly against the source folder.
+- WorkBuddy archive encoding: PASS. Every non-ASCII filename carries the ZIP UTF-8 flag, and the package contains no `.DS_Store`, `._*`, or `__MACOSX` metadata.
+- Host compatibility: PASS. The installed WorkBuddy application uses `~/.workbuddy/skills/<name>/SKILL.md` packages with optional bundled resources, matching the published archive structure; no local WorkBuddy installation was modified during the test.
+- Dependency boundary: PASS. The repository and distributable Skill contain no executable business scripts, third-party connection configuration, or platform-specific workflow dependency.

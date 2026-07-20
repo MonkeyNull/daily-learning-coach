@@ -17,7 +17,7 @@ description: Use when starting, resuming, or managing a structured learning proj
 - 任一目标文件已存在或只有部分学习文件：执行“恢复并补齐”，逐文件检查，保留已有内容，不覆盖记录。
 - 已有完整学习文件：执行“开始今日学习”。
 
-创建前预检 `AGENTS.md`、框架、状态、主计划和复习计划的每一个目标路径。发现同名文件时不得整文件替换；只补缺失章节。若现有内容与学习规则发生实质冲突，说明差异并等待用户确认。
+创建前预检 `AGENTS.md`、`CLAUDE.md`、`CODEBUDDY.md`、框架、状态、主计划和复习计划的每一个目标路径。发现同名文件时不得整文件替换；只补缺失章节。若现有内容与学习规则发生实质冲突，说明差异并等待用户确认。
 
 ## 初始化项目
 
@@ -42,7 +42,7 @@ description: Use when starting, resuming, or managing a structured learning proj
 5. 不得通过跳过问题、互动、纠偏或复盘来强行满足单次时长。
 6. 纯复习课要写每日记录，但不能把旧内容再次注册为一套新的 D0-D30。
 7. 中断时只记录已发生的进度，未完成节点保持未完成。
-8. 任何目标路径碰撞都按恢复处理；不得用模板覆盖已有 `AGENTS.md` 或用户笔记。
+8. 任何目标路径碰撞都按恢复处理；不得用模板覆盖已有 `AGENTS.md`、`CLAUDE.md`、`CODEBUDDY.md` 或用户笔记。
 
 ## 反合理化检查
 
