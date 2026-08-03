@@ -4,6 +4,17 @@
 
 同一份 Skill 可用于 Codex、Claude Code、CodeBuddy Code 和 WorkBuddy。Skill 本身不包含可执行脚本或第三方连接配置；核心内容只有 Markdown 指令、参考文档和项目模板。
 
+## 发布状态
+
+| 渠道 | 状态 |
+| --- | --- |
+| GitHub / 手动安装 | 已公开，可直接使用 |
+| Claude Code 自建 Marketplace | 已就绪，可按下方命令安装 |
+| Codex Plugins Directory | 投稿材料已就绪，等待开发者账号提交审核 |
+| Claude Code `claude-community` | 投稿材料已就绪，等待开发者账号提交审核 |
+| WorkBuddy 本地上传 | 已就绪，可直接导入 ZIP |
+| WorkBuddy SkillHub | 等待腾讯确认社区投稿入口与审核 |
+
 ## Codex
 
 使用 Codex 自带的 Skill 安装器：
@@ -30,6 +41,21 @@ test ! -e ~/.codex/skills/daily-learning-coach && \
 
 ## Claude Code
 
+推荐通过本仓库提供的 Claude Code Marketplace 安装：
+
+```text
+/plugin marketplace add MonkeyNull/daily-learning-coach
+/plugin install daily-learning-coach@monkeynull-learning
+```
+
+安装后可显式调用：
+
+```text
+/daily-learning-coach:daily-learning-coach 创建一个新的每日学习项目
+```
+
+也可以继续使用个人 Skills 目录：
+
 ```bash
 git clone https://github.com/MonkeyNull/daily-learning-coach.git
 mkdir -p ~/.claude/skills
@@ -37,7 +63,7 @@ test ! -e ~/.claude/skills/daily-learning-coach && \
   cp -R daily-learning-coach/daily-learning-coach ~/.claude/skills/daily-learning-coach
 ```
 
-Claude Code 会自动发现该 Skill，也可以显式调用：
+个人目录安装后，Claude Code 会自动发现该 Skill，也可以显式调用：
 
 ```text
 /daily-learning-coach 创建一个新的每日学习项目
@@ -66,6 +92,8 @@ test ! -e ~/.codebuddy/skills/daily-learning-coach && \
 4. 输入“使用每日学习教练创建一个新的每日学习项目”，或“恢复当前项目并开始今天的学习”。
 
 WorkBuddy 也可以通过技能选择器显式选择该 Skill。每天继续学习时应选择同一个项目目录，学习状态会从 Markdown 文件恢复。
+
+WorkBuddy SkillHub 尚未收录时，本地上传 ZIP 的功能不受影响。
 
 ## 其他 Agent
 
@@ -104,6 +132,6 @@ WorkBuddy 也可以通过技能选择器显式选择该 Skill。每天继续学�
 
 ## 仓库结构
 
-可安装 Skill 位于 [`daily-learning-coach/`](daily-learning-coach/)，WorkBuddy 上传包位于 [`dist/`](dist/)，行为测试场景位于 [`tests/`](tests/)。
+可安装 Skill 位于 [`daily-learning-coach/`](daily-learning-coach/)，WorkBuddy 和 OpenAI 上传包位于 [`dist/`](dist/)，行为测试场景位于 [`tests/`](tests/)，各平台投稿资料位于 [`submission/`](submission/)。
 
-采用 [MIT License](LICENSE)。
+采用 [MIT License](LICENSE)。另请参阅[隐私政策](PRIVACY.md)、[使用条款](TERMS.md)和[支持说明](SUPPORT.md)。

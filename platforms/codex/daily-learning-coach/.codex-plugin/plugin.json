@@ -1,0 +1,42 @@
+{
+  "name": "daily-learning-coach",
+  "version": "1.0.0",
+  "description": "用计划、主动回忆、练习纠偏和间隔复习推进每日学习。",
+  "author": {
+    "name": "MonkeyNull",
+    "url": "https://github.com/MonkeyNull"
+  },
+  "homepage": "https://github.com/MonkeyNull/daily-learning-coach",
+  "repository": "https://github.com/MonkeyNull/daily-learning-coach",
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "active-recall",
+    "spaced-repetition",
+    "study-plan",
+    "中文"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "每日学习教练",
+    "shortDescription": "用主动回忆与间隔复习推进可持续的每日学习",
+    "longDescription": "为任意学习主题建立可跨会话恢复的 Markdown 学习系统。每次先核对真实进度与到期复习，再根据可用时间安排主动回忆、互动纠偏、新内容和学习记录。",
+    "developerName": "MonkeyNull",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/MonkeyNull/daily-learning-coach",
+    "privacyPolicyURL": "https://github.com/MonkeyNull/daily-learning-coach/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/MonkeyNull/daily-learning-coach/blob/main/TERMS.md",
+    "defaultPrompt": [
+      "创建一个新的每日学习项目，并逐项确认我的目标。",
+      "恢复当前学习项目，检查今天到期的复习。",
+      "我今天只有 20 分钟，请按真实复习负载安排学习。"
+    ],
+    "brandColor": "#2563EB",
+    "composerIcon": "./skills/daily-learning-coach/assets/brand/icon-512.png",
+    "logo": "./skills/daily-learning-coach/assets/brand/icon-512.png"
+  }
+}

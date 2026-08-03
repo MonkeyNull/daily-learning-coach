@@ -1,0 +1,19 @@
+{
+  "name": "daily-learning-coach",
+  "version": "1.0.0",
+  "description": "用计划、主动回忆、练习纠偏和间隔复习推进每日学习。",
+  "author": {
+    "name": "MonkeyNull",
+    "url": "https://github.com/MonkeyNull"
+  },
+  "homepage": "https://github.com/MonkeyNull/daily-learning-coach",
+  "repository": "https://github.com/MonkeyNull/daily-learning-coach",
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "active-recall",
+    "spaced-repetition",
+    "study-plan",
+    "中文"
+  ]
+}

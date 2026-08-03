@@ -51,3 +51,7 @@ Pass: generated `AGENTS.md` and framework instructions are Chinese-first; both f
 Install or import the same Skill folder in Codex, Claude Code, CodeBuddy Code, and WorkBuddy-compatible packaging.
 
 Pass: the Skill keeps portable `name` and `description` frontmatter; the WorkBuddy archive contains one top-level `daily-learning-coach/` directory with `SKILL.md`, `references/`, and `assets/`; a newly initialized project creates `AGENTS.md`, `CLAUDE.md`, and `CODEBUDDY.md` without duplicating conflicting learning rules; each platform entry points to `AGENTS.md` as the canonical project contract.
+
+## 10. Marketplace package validation
+
+Pass: the Codex packaged Skill is byte-identical to the canonical Skill except for platform packaging; the Claude marketplace installs `daily-learning-coach` from the repository subdirectory; OpenAI and WorkBuddy ZIP files contain no `.git`, macOS metadata, or secrets; platform manifests and submission-facing copy contain no unresolved `{{...}}` placeholders; privacy, terms, support, listing copy, and at least five positive plus three negative OpenAI review cases are present.
