@@ -1,0 +1,7 @@
+# {{TOPIC}} 学习项目（CodeBuddy / WorkBuddy 入口）
+
+本项目的学习规则以 `AGENTS.md` 为唯一事实源。每次新会话开始、讲授新内容或修改学习状态前，先完整读取并执行 `AGENTS.md`，再按其中顺序恢复项目。
+
+若已安装并启用 `daily-learning-coach`，可通过 `/daily-learning-coach`、技能选择器或自然语言触发创建、恢复和今日学习。即使 Skill 不可用，也必须执行 `AGENTS.md` 和 `学习框架运行指南.md` 中的规则。
+
+若本文件与 `AGENTS.md` 出现冲突，先报告冲突，不得用本文件覆盖较完整或较新的项目证据。

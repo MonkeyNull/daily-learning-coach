@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">每日学习教练</title>
+  <desc id="desc">一本打开的书、向上的学习路径和复习循环组成的图标</desc>
+  <defs>
+    <linearGradient id="bg" x1="56" y1="40" x2="456" y2="472" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <path d="M96 148c56-22 109-13 160 27v216c-48-38-101-48-160-28V148Z" fill="#fff" opacity=".96"/>
+  <path d="M416 148c-56-22-109-13-160 27v216c48-38 101-48 160-28V148Z" fill="#E0F2FE"/>
+  <path d="M256 175v216" stroke="#BFDBFE" stroke-width="12" stroke-linecap="round"/>
+  <path d="M138 226c35-8 65-3 90 14M138 278c35-8 65-3 90 14M374 226c-35-8-65-3-90 14" fill="none" stroke="#2563EB" stroke-width="14" stroke-linecap="round"/>
+  <path d="M290 309c18-31 58-42 90-23 28 17 40 51 29 81" fill="none" stroke="#0F766E" stroke-width="16" stroke-linecap="round"/>
+  <path d="m407 337 5 34-34-6" fill="none" stroke="#0F766E" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="338" cy="330" r="12" fill="#0F766E"/>
+</svg>

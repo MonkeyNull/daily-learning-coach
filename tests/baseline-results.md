@@ -48,7 +48,21 @@ Date: 2026-07-20.
 
 - Open-format validation: PASS. The shared Skill retains portable `name` and `description` frontmatter, and official `quick_validate.py` reports `Skill is valid!` for both the repository folder and the extracted WorkBuddy package.
 - Platform entry files: PASS. Rendered `AGENTS.md`, `CLAUDE.md`, and `CODEBUDDY.md` contain no unresolved `{{TOPIC}}`; the Claude and CodeBuddy/WorkBuddy entries point to `AGENTS.md` as the unique project-rule source instead of duplicating the workflow.
-- WorkBuddy archive structure: PASS. The archive contains one `daily-learning-coach/` root with `SKILL.md`, `references/`, and `assets/`; all 12 files round-trip exactly against the source folder.
+- WorkBuddy archive structure: PASS. The archive contains one `daily-learning-coach/` root with the portable `SKILL.md`, `agents/`, `references/`, and project templates; platform-specific manifests and branding files may remain outside this minimal archive.
 - WorkBuddy archive encoding: PASS. Every non-ASCII filename carries the ZIP UTF-8 flag, and the package contains no `.DS_Store`, `._*`, or `__MACOSX` metadata.
 - Host compatibility: PASS. The installed WorkBuddy application uses `~/.workbuddy/skills/<name>/SKILL.md` packages with optional bundled resources, matching the published archive structure; no local WorkBuddy installation was modified during the test.
 - Dependency boundary: PASS. The repository and distributable Skill contain no executable business scripts, third-party connection configuration, or platform-specific workflow dependency.
+
+## Marketplace packaging evidence
+
+Date: 2026-07-30.
+
+- Canonical Skill: PASS. Official `quick_validate.py` reports `Skill is valid!`.
+- Codex plugin: PASS. The generated skills-only package passes `validate_plugin.py`; its packaged Skill is byte-identical to the canonical Skill except for the intentionally excluded Claude manifest.
+- Claude Code plugin: PASS. `claude plugin validate ./daily-learning-coach --strict` reports `Validation passed`.
+- Claude Code marketplace: PASS. `claude plugin validate . --strict` reports `Validation passed` for `.claude-plugin/marketplace.json`.
+- Submission coverage: PASS. OpenAI review material includes five positive and three negative cases, public listing copy, starter prompts, initial release notes, and manual identity/attestation checks.
+- Legal and support material: PASS. Public privacy, terms, and support documents describe a local Markdown-only workflow with no maintainer-operated server or analytics.
+- Brand asset: PASS. The reviewed PNG is 512 × 512 and matches the included SVG source.
+- Archive safety: PASS. OpenAI and WorkBuddy ZIP files contain no Git/macOS metadata or common secret patterns; every non-ASCII filename has the ZIP UTF-8 flag.
+- Placeholder safety: PASS. Platform manifests and submission-facing copy contain no unresolved template placeholders. Placeholders remain only inside the project templates and the instructions that explain how to replace them.

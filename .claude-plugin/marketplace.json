@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "monkeynull-learning",
+  "owner": {
+    "name": "MonkeyNull"
+  },
+  "description": "MonkeyNull 发布的学习与知识管理插件。",
+  "plugins": [
+    {
+      "name": "daily-learning-coach",
+      "source": "./daily-learning-coach",
+      "description": "用计划、主动回忆、练习纠偏和间隔复习推进每日学习。",
+      "version": "1.0.0",
+      "category": "productivity",
+      "tags": [
+        "learning",
+        "active-recall",
+        "spaced-repetition",
+        "中文"
+      ]
+    }
+  ]
+}
